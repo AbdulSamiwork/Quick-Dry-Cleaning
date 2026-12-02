@@ -1,0 +1,34 @@
+2026-11-26 14:34:15.777: [INFO] CurrentProfilePath: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default
+2026-11-26 14:34:15.777: [INFO] Profiles total count: 1
+2026-11-26 14:34:15.777: [INFO] Profile: name=Profile 1 path=C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default lastActive=null
+2026-11-26 14:34:15.777: [INFO] LastUsedProfileDir: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default
+2026-11-26 14:34:15.777: [INFO] VisibilityChanged: 0
+2026-11-26 14:34:15.862: [INFO] OnDoneLoading sync enabled: 0
+2026-11-26 14:34:15.862: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-26 14:34:15.862: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-26 14:34:15.862: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-26 14:34:15.870: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-26 14:34:27.944: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 10:41:41.266: [INFO] CurrentProfilePath: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default
+2026-11-27 10:41:41.266: [INFO] Profiles total count: 1
+2026-11-27 10:41:41.266: [INFO] Profile: name=Profile 1 path=C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default lastActive=2026-11-27T10:41:14.095Z
+2026-11-27 10:41:41.266: [INFO] LastUsedProfileDir: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default
+2026-11-27 10:41:41.266: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default lastActive=2026-11-27T10:41:14.095Z
+2026-11-27 10:41:41.266: [INFO] VisibilityChanged: 0
+2026-11-27 10:41:41.348: [INFO] OnDoneLoading sync enabled: 0
+2026-11-27 10:41:41.348: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-27 10:41:41.348: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-27 10:41:41.348: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-27 10:41:41.352: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-11-27 10:42:05.011: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 13:06:42.035: [INFO] CurrentProfilePath: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default
+2026-11-28 13:06:42.035: [INFO] Profiles total count: 1
+2026-11-28 13:06:42.035: [INFO] Profile: name=Profile 1 path=C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default lastActive=2026-11-27T10:59:53.645Z
+2026-11-28 13:06:42.035: [INFO] LastUsedProfileDir: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default
+2026-11-28 13:06:42.035: [INFO] MostRecentlyActiveProfile: name=Profile 1 path=C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default lastActive=2026-11-27T10:59:53.645Z
+2026-11-28 13:06:42.035: [INFO] VisibilityChanged: 0
+2026-11-28 13:06:42.128: [INFO] OnDoneLoading sync enabled: 0
+2026-11-28 13:06:42.128: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-11-28 13:06:42.128: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-11-28 13:06:42.128: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-11-28 13:06:42.132: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0

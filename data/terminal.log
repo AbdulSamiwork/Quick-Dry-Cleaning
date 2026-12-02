@@ -1,0 +1,826 @@
+2026-10-16 20:40:06,862 [INFO] Initializing QDCMainWindow...
+2026-10-16 20:40:06,869 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-16 20:40:06,882 [INFO] Database schema applied successfully.
+2026-10-16 20:40:07,622 [INFO] Loading UI from: file:///C:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-16 20:40:07,927 [INFO] QDC Desktop Application running main loop.
+2026-10-16 20:43:37,502 [INFO] Initializing QDCMainWindow...
+2026-10-16 20:43:37,504 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-16 20:43:37,508 [INFO] Database schema applied successfully.
+2026-10-16 20:43:37,802 [INFO] Loading UI from: file:///C:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-16 20:43:37,921 [INFO] QDC Desktop Application running main loop.
+2026-10-16 20:46:45,352 [INFO] Initializing QDCMainWindow...
+2026-10-16 20:46:45,353 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-16 20:46:45,358 [INFO] Database schema applied successfully.
+2026-10-16 20:46:45,608 [INFO] Loading UI from: file:///C:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-16 20:46:45,699 [INFO] QDC Desktop Application running main loop.
+2026-10-16 20:47:08,185 [INFO] Initializing QDCMainWindow...
+2026-10-16 20:47:08,186 [INFO] Initializing SQLite Database at: c:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-16 20:47:08,189 [INFO] Database schema applied successfully.
+2026-10-16 20:47:08,439 [INFO] Loading UI from: file:///c:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-16 20:47:08,528 [INFO] QDC Desktop Application running main loop.
+2026-10-16 20:50:05,167 [INFO] Initializing QDCMainWindow...
+2026-10-16 20:50:05,168 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-16 20:50:05,173 [INFO] Database schema applied successfully.
+2026-10-16 20:50:05,432 [INFO] Loading UI from: file:///C:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-16 20:50:05,529 [INFO] QDC Desktop Application running main loop.
+2026-10-16 20:50:59,586 [INFO] Initializing QDCMainWindow...
+2026-10-16 20:50:59,587 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-16 20:50:59,593 [INFO] Database schema applied successfully.
+2026-10-16 20:50:59,958 [INFO] Initializing QDCMainWindow...
+2026-10-16 20:50:59,959 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-16 20:50:59,971 [INFO] Database schema applied successfully.
+2026-10-16 20:51:01,716 [INFO] Loading UI from: file:///C:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-16 20:51:02,261 [INFO] QDC Desktop Application running main loop.
+2026-10-16 20:51:04,429 [INFO] Loading UI from: file:///C:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-16 20:51:05,903 [INFO] QDC Desktop Application running main loop.
+2026-10-17 15:50:09,990 [INFO] Initializing QDCMainWindow...
+2026-10-17 15:50:09,992 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 15:50:09,997 [INFO] Database schema applied successfully.
+2026-10-17 15:50:10,296 [INFO] Loading UI from: file:///C:/Users/sb850/OneDrive/Desktop/QDC 1/ui/index.html
+2026-10-17 15:50:10,581 [INFO] QDC Desktop Application running main loop.
+2026-10-17 15:55:46,965 [INFO] Local UI server started on http://127.0.0.1:58880 serving C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 15:55:46,966 [INFO] Initializing QDCMainWindow...
+2026-10-17 15:55:46,966 [INFO] Initializing SQLite Database at: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 15:55:47,037 [INFO] Database schema applied successfully.
+2026-10-17 15:55:49,474 [INFO] Loading UI from: http://127.0.0.1:58880/index.html
+2026-10-17 15:55:49,723 [INFO] QDC Desktop Application running main loop.
+2026-10-17 16:14:39,340 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 16:14:39,342 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 16:14:39,379 [INFO] Database schema applied successfully.
+2026-10-17 16:14:39,670 [INFO] Local UI server: http://127.0.0.1:49802 → C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 16:14:39,710 [INFO] Loading UI: http://127.0.0.1:49802/index.html
+2026-10-17 16:14:39,711 [INFO] Launching pywebview window...
+2026-10-17 16:18:07,649 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 16:18:07,649 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 16:18:07,655 [INFO] Database schema applied successfully.
+2026-10-17 16:18:07,713 [INFO] Local UI server: http://127.0.0.1:62920 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 16:18:07,714 [INFO] Loading UI: http://127.0.0.1:62920/index.html
+2026-10-17 16:18:07,715 [INFO] Launching pywebview window...
+2026-10-17 16:19:04,634 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 16:19:04,634 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 16:19:04,640 [INFO] Database schema applied successfully.
+2026-10-17 16:19:04,675 [INFO] Local UI server: http://127.0.0.1:64626 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 16:19:04,675 [INFO] Loading UI: http://127.0.0.1:64626/index.html
+2026-10-17 16:19:04,676 [INFO] Launching pywebview window...
+2026-10-17 16:23:38,330 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmpo9ckg98f\\EBWebView\\lockfile'
+2026-10-17 16:48:02,150 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 16:48:02,150 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 16:48:02,157 [INFO] Database schema applied successfully.
+2026-10-17 16:48:02,200 [INFO] Local UI server: http://127.0.0.1:10510 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 16:48:02,200 [INFO] Loading UI: http://127.0.0.1:10510/index.html
+2026-10-17 16:48:02,201 [INFO] Launching pywebview window...
+2026-10-17 16:54:04,937 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 16:54:04,938 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 16:54:04,941 [INFO] Database schema applied successfully.
+2026-10-17 16:54:04,965 [INFO] Local UI server: http://127.0.0.1:14266 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 16:54:04,966 [INFO] Loading UI: http://127.0.0.1:14266/index.html
+2026-10-17 16:54:04,966 [INFO] Launching pywebview window...
+2026-10-17 17:02:51,524 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:02:51,525 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:02:51,531 [INFO] Database schema applied successfully.
+2026-10-17 17:02:51,580 [INFO] Local UI server: http://127.0.0.1:4005 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:02:51,580 [INFO] Loading UI: http://127.0.0.1:4005/index.html
+2026-10-17 17:02:51,581 [INFO] Launching pywebview window...
+2026-10-17 17:02:54,383 [DEBUG] Using WinForms / Chromium
+2026-10-17 17:02:59,094 [DEBUG] before_load event fired. injecting pywebview object
+2026-10-17 17:02:59,096 [DEBUG] Loading JS files from C:\Users\sb850\AppData\Roaming\Python\Python313\site-packages\webview\js
+2026-10-17 17:02:59,363 [DEBUG] _pywebviewready event fired
+2026-10-17 17:02:59,382 [DEBUG] loaded event fired
+2026-10-17 17:08:19,369 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:08:19,369 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:08:19,375 [INFO] Database schema applied successfully.
+2026-10-17 17:08:19,402 [INFO] Local UI server: http://127.0.0.1:2061 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:08:19,402 [INFO] Loading UI: http://127.0.0.1:2061/index.html
+2026-10-17 17:08:19,404 [INFO] Launching pywebview window...
+2026-10-17 17:08:21,505 [DEBUG] Using WinForms / Chromium
+2026-10-17 17:08:25,174 [DEBUG] before_load event fired. injecting pywebview object
+2026-10-17 17:08:25,175 [DEBUG] Loading JS files from C:\Users\sb850\AppData\Roaming\Python\Python313\site-packages\webview\js
+2026-10-17 17:08:25,305 [DEBUG] _pywebviewready event fired
+2026-10-17 17:08:25,321 [DEBUG] loaded event fired
+2026-10-17 17:08:46,716 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmps4fidh2c\\EBWebView\\Default\\Cache\\No_Vary_Search\\journal.baj'
+2026-10-17 17:18:44,028 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:18:44,029 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:18:44,034 [INFO] Database schema applied successfully.
+2026-10-17 17:18:44,064 [INFO] Local UI server: http://127.0.0.1:11160 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:18:44,064 [INFO] Loading UI: http://127.0.0.1:11160/index.html
+2026-10-17 17:18:44,064 [INFO] Launching pywebview window...
+2026-10-17 17:18:45,674 [DEBUG] Using WinForms / Chromium
+2026-10-17 17:18:49,005 [DEBUG] before_load event fired. injecting pywebview object
+2026-10-17 17:18:49,006 [DEBUG] Loading JS files from C:\Users\sb850\AppData\Roaming\Python\Python313\site-packages\webview\js
+2026-10-17 17:18:49,073 [DEBUG] _pywebviewready event fired
+2026-10-17 17:18:49,083 [DEBUG] loaded event fired
+2026-10-17 17:25:40,570 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:25:40,570 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:25:40,575 [INFO] Database schema applied successfully.
+2026-10-17 17:25:40,730 [INFO] Local UI server: http://127.0.0.1:8943 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:25:40,730 [INFO] Loading UI: http://127.0.0.1:8943/index.html
+2026-10-17 17:25:40,732 [INFO] Launching pywebview window...
+2026-10-17 17:25:52,866 [DEBUG] Using WinForms / Chromium
+2026-10-17 17:25:57,548 [DEBUG] before_load event fired. injecting pywebview object
+2026-10-17 17:25:57,549 [DEBUG] Loading JS files from C:\Users\sb850\AppData\Roaming\Python\Python313\site-packages\webview\js
+2026-10-17 17:25:57,568 [ERROR] [BROWSER JS ERROR] ERROR: Uncaught SyntaxError: Unexpected reserved word at http://127.0.0.1:8943/js/components/customer/pickup_settlement_modal.js:242
+STACK: SyntaxError: Unexpected reserved word
+2026-10-17 17:25:57,700 [DEBUG] _pywebviewready event fired
+2026-10-17 17:25:57,749 [DEBUG] loaded event fired
+2026-10-17 17:26:20,536 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:26:20,537 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:26:20,542 [INFO] Database schema applied successfully.
+2026-10-17 17:26:20,564 [INFO] Local UI server: http://127.0.0.1:3640 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:26:20,564 [INFO] Loading UI: http://127.0.0.1:3640/index.html
+2026-10-17 17:26:20,565 [INFO] Launching pywebview window...
+2026-10-17 17:26:22,536 [DEBUG] Using WinForms / Chromium
+2026-10-17 17:26:26,047 [DEBUG] before_load event fired. injecting pywebview object
+2026-10-17 17:26:26,048 [DEBUG] Loading JS files from C:\Users\sb850\AppData\Roaming\Python\Python313\site-packages\webview\js
+2026-10-17 17:26:26,133 [ERROR] [BROWSER JS ERROR] ERROR: Uncaught SyntaxError: Unexpected reserved word at http://127.0.0.1:3640/js/components/customer/pickup_settlement_modal.js:242
+STACK: SyntaxError: Unexpected reserved word
+2026-10-17 17:26:26,145 [DEBUG] _pywebviewready event fired
+2026-10-17 17:26:26,160 [DEBUG] loaded event fired
+2026-10-17 17:26:31,933 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmpos5zmvlk\\EBWebView\\Default\\shared_proto_db\\metadata\\000003.log'
+2026-10-17 17:34:29,230 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:34:29,232 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:34:29,242 [INFO] Database schema applied successfully.
+2026-10-17 17:34:29,425 [INFO] Local UI server: http://127.0.0.1:14915 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:34:29,425 [INFO] Loading UI: http://127.0.0.1:14915/index.html
+2026-10-17 17:34:29,426 [INFO] Launching pywebview window...
+2026-10-17 17:35:21,946 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:35:21,947 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:35:21,952 [INFO] Database schema applied successfully.
+2026-10-17 17:35:21,977 [INFO] Local UI server: http://127.0.0.1:6489 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:35:21,977 [INFO] Loading UI: http://127.0.0.1:6489/index.html
+2026-10-17 17:35:21,977 [INFO] Launching pywebview window...
+2026-10-17 17:35:24,646 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-17 17:35:24,647 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-17 17:35:24,653 [INFO] Database schema applied successfully.
+2026-10-17 17:35:24,687 [INFO] Local UI server: http://127.0.0.1:5593 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-17 17:35:24,687 [INFO] Loading UI: http://127.0.0.1:5593/index.html
+2026-10-17 17:35:24,688 [INFO] Launching pywebview window...
+2026-10-17 17:36:23,191 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmpucgito0z\\EBWebView\\lockfile'
+2026-10-17 17:36:42,995 [INFO] Thermal receipt spooled for Order #1011
+2026-10-17 17:38:09,030 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmpmwuoyd8r\\EBWebView\\Default\\shared_proto_db\\metadata\\000003.log'
+2026-10-19 14:50:42,307 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-10-19 14:50:42,307 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-10-19 14:50:42,313 [INFO] Database schema applied successfully.
+2026-10-19 14:50:42,335 [INFO] Local UI server: http://127.0.0.1:5418 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-10-19 14:50:42,335 [INFO] Loading UI: http://127.0.0.1:5418/index.html
+2026-10-19 14:50:42,336 [INFO] Launching pywebview window...
+2026-11-16 20:18:42,253 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-16 20:18:42,253 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-16 20:18:42,259 [INFO] Database schema applied successfully.
+2026-11-16 20:18:42,303 [INFO] Local UI server: http://127.0.0.1:10954 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-16 20:18:42,304 [INFO] Loading UI: http://127.0.0.1:10954/index.html
+2026-11-16 20:18:42,304 [INFO] Launching pywebview window...
+2026-11-16 20:29:47,305 [INFO] Database schema applied successfully.
+2026-11-16 20:38:53,315 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-16 20:38:53,316 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-16 20:38:53,319 [INFO] Database schema applied successfully.
+2026-11-16 20:38:53,340 [INFO] Local UI server: http://127.0.0.1:13817 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-16 20:38:53,340 [INFO] Loading UI: http://127.0.0.1:13817/index.html
+2026-11-16 20:38:53,341 [INFO] Launching pywebview window...
+2026-11-16 20:39:24,926 [INFO] Thermal receipt spooled for Order #1013
+2026-11-16 20:40:30,731 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmpp2t38_oa\\EBWebView\\Default\\shared_proto_db\\metadata\\000003.log'
+2026-11-17 19:33:02,171 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-17 19:33:02,172 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-17 19:33:02,180 [INFO] Database schema applied successfully.
+2026-11-17 19:33:02,219 [INFO] Local UI server: http://127.0.0.1:10471 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-17 19:33:02,219 [INFO] Loading UI: http://127.0.0.1:10471/index.html
+2026-11-17 19:33:02,219 [INFO] Launching pywebview window...
+2026-11-17 19:33:28,575 [INFO] Thermal receipt spooled for Order #1013
+2026-11-17 19:33:42,372 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-17 19:33:42,373 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-17 19:33:42,377 [INFO] Database schema applied successfully.
+2026-11-17 19:33:42,394 [INFO] Local UI server: http://127.0.0.1:13503 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-17 19:33:42,394 [INFO] Loading UI: http://127.0.0.1:13503/index.html
+2026-11-17 19:33:42,394 [INFO] Launching pywebview window...
+2026-11-17 20:23:51,199 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-17 20:23:51,200 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-17 20:23:51,204 [INFO] Database schema applied successfully.
+2026-11-17 20:23:51,222 [INFO] Local UI server: http://127.0.0.1:12485 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-17 20:23:51,222 [INFO] Loading UI: http://127.0.0.1:12485/index.html
+2026-11-17 20:23:51,223 [INFO] Launching pywebview window...
+2026-11-17 20:33:58,935 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-17 20:33:58,935 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-17 20:33:58,939 [INFO] Database schema applied successfully.
+2026-11-17 20:33:58,970 [INFO] Local UI server: http://127.0.0.1:8369 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-17 20:33:58,970 [INFO] Loading UI: http://127.0.0.1:8369/index.html
+2026-11-17 20:33:58,970 [INFO] Launching pywebview window...
+2026-11-17 20:34:13,670 [INFO] Thermal receipt PDF generated: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\receipts\Receipt_#1013.pdf
+2026-11-17 20:36:49,438 [INFO] Database schema applied successfully.
+2026-11-17 20:36:49,660 [INFO] Thermal receipt PDF generated: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\receipts\Receipt_#1013.pdf
+2026-11-18 13:18:26,577 [INFO] Database schema applied successfully.
+2026-11-18 13:18:27,395 [INFO] Thermal receipt PDF generated: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\receipts\Receipt_#1013.pdf
+2026-11-18 13:21:20,654 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 13:21:20,655 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 13:21:20,658 [INFO] Database schema applied successfully.
+2026-11-18 13:21:20,678 [INFO] Local UI server: http://127.0.0.1:5485 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 13:21:20,678 [INFO] Loading UI: http://127.0.0.1:5485/index.html
+2026-11-18 13:21:20,679 [INFO] Launching pywebview window...
+2026-11-18 13:51:38,295 [INFO] Database schema applied successfully.
+2026-11-18 13:52:34,714 [INFO] Database schema applied successfully.
+2026-11-18 13:54:29,106 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 13:54:29,107 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 13:54:29,111 [INFO] Database schema applied successfully.
+2026-11-18 13:54:29,135 [INFO] Local UI server: http://127.0.0.1:9512 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 13:54:29,135 [INFO] Loading UI: http://127.0.0.1:9512/index.html
+2026-11-18 13:54:29,135 [INFO] Launching pywebview window...
+2026-11-18 14:31:05,969 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 14:31:05,970 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 14:31:05,973 [INFO] Database schema applied successfully.
+2026-11-18 14:31:05,989 [INFO] Local UI server: http://127.0.0.1:11463 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 14:31:05,989 [INFO] Loading UI: http://127.0.0.1:11463/index.html
+2026-11-18 14:31:05,990 [INFO] Launching pywebview window...
+2026-11-18 14:58:05,776 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 14:58:05,776 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 14:58:05,779 [INFO] Database schema applied successfully.
+2026-11-18 14:58:05,796 [INFO] Local UI server: http://127.0.0.1:13390 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 14:58:05,796 [INFO] Loading UI: http://127.0.0.1:13390/index.html
+2026-11-18 14:58:05,797 [INFO] Launching pywebview window...
+2026-11-18 15:08:15,219 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 15:08:15,219 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 15:08:15,223 [INFO] Database schema applied successfully.
+2026-11-18 15:08:15,244 [INFO] Local UI server: http://127.0.0.1:12882 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 15:08:15,244 [INFO] Loading UI: http://127.0.0.1:12882/index.html
+2026-11-18 15:08:15,245 [INFO] Launching pywebview window...
+2026-11-18 15:16:39,231 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 15:16:39,232 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 15:16:39,235 [INFO] Database schema applied successfully.
+2026-11-18 15:16:39,252 [INFO] Local UI server: http://127.0.0.1:3665 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 15:16:39,252 [INFO] Loading UI: http://127.0.0.1:3665/index.html
+2026-11-18 15:16:39,252 [INFO] Launching pywebview window...
+2026-11-18 15:33:55,416 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 15:33:55,416 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 15:33:55,423 [INFO] Database schema applied successfully.
+2026-11-18 15:33:55,444 [INFO] Local UI server: http://127.0.0.1:1424 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 15:33:55,444 [INFO] Loading UI: http://127.0.0.1:1424/index.html
+2026-11-18 15:33:55,445 [INFO] Launching pywebview window...
+2026-11-18 16:19:43,102 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 16:19:43,102 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 16:19:43,106 [INFO] Database schema applied successfully.
+2026-11-18 16:19:43,122 [INFO] Local UI server: http://127.0.0.1:12465 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 16:19:43,122 [INFO] Loading UI: http://127.0.0.1:12465/index.html
+2026-11-18 16:19:43,123 [INFO] Launching pywebview window...
+2026-11-18 16:19:54,265 [INFO] Automatic online backup is currently disabled.
+2026-11-18 17:23:04,865 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 17:23:04,865 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 17:23:04,868 [INFO] Database schema applied successfully.
+2026-11-18 17:23:04,885 [INFO] Local UI server: http://127.0.0.1:10162 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 17:23:04,885 [INFO] Loading UI: http://127.0.0.1:10162/index.html
+2026-11-18 17:23:04,885 [INFO] Launching pywebview window...
+2026-11-18 17:29:37,367 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmpk9kusicw\\EBWebView\\Default\\shared_proto_db\\metadata\\000003.log'
+2026-11-18 18:41:13,493 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 18:41:13,493 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 18:41:13,498 [INFO] Database schema applied successfully.
+2026-11-18 18:41:13,516 [INFO] Local UI server: http://127.0.0.1:1590 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 18:41:13,517 [INFO] Loading UI: http://127.0.0.1:1590/index.html
+2026-11-18 18:41:13,518 [INFO] Launching pywebview window...
+2026-11-18 18:48:15,483 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 18:48:15,483 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 18:48:15,487 [INFO] Database schema applied successfully.
+2026-11-18 18:48:15,502 [INFO] Local UI server: http://127.0.0.1:4547 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 18:48:15,502 [INFO] Loading UI: http://127.0.0.1:4547/index.html
+2026-11-18 18:48:15,503 [INFO] Launching pywebview window...
+2026-11-18 19:06:20,144 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 19:06:20,144 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 19:06:20,150 [INFO] Database schema applied successfully.
+2026-11-18 19:06:20,195 [INFO] Local UI server: http://127.0.0.1:8908 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 19:06:20,195 [INFO] Loading UI: http://127.0.0.1:8908/index.html
+2026-11-18 19:06:20,195 [INFO] Launching pywebview window...
+2026-11-18 19:19:38,084 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-18 19:19:38,084 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-18 19:19:38,090 [INFO] Database schema applied successfully.
+2026-11-18 19:19:38,137 [INFO] Local UI server: http://127.0.0.1:10907 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-18 19:19:38,138 [INFO] Loading UI: http://127.0.0.1:10907/index.html
+2026-11-18 19:19:38,138 [INFO] Launching pywebview window...
+2026-11-19 14:20:40,906 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 14:20:40,906 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 14:20:40,909 [INFO] Database schema applied successfully.
+2026-11-19 14:20:40,925 [INFO] Local UI server: http://127.0.0.1:4179 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 14:20:40,925 [INFO] Loading UI: http://127.0.0.1:4179/index.html
+2026-11-19 14:20:40,926 [INFO] Launching pywebview window...
+2026-11-19 14:21:09,796 [INFO] Automatic online backup is currently disabled.
+2026-11-19 14:33:57,566 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 14:33:57,567 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 14:33:57,570 [INFO] Database schema applied successfully.
+2026-11-19 14:33:57,586 [INFO] Local UI server: http://127.0.0.1:1823 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 14:33:57,586 [INFO] Loading UI: http://127.0.0.1:1823/index.html
+2026-11-19 14:33:57,587 [INFO] Launching pywebview window...
+2026-11-19 15:08:37,315 [INFO] Automatic online backup is currently disabled.
+2026-11-19 15:39:14,521 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 15:39:14,521 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 15:39:14,525 [INFO] Database schema applied successfully.
+2026-11-19 15:39:14,585 [INFO] Local UI server: http://127.0.0.1:6337 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 15:39:14,585 [INFO] Loading UI: http://127.0.0.1:6337/index.html
+2026-11-19 15:39:14,586 [INFO] Launching pywebview window...
+2026-11-19 15:42:37,402 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 15:42:37,402 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 15:42:37,406 [INFO] Database schema applied successfully.
+2026-11-19 15:42:37,421 [INFO] Local UI server: http://127.0.0.1:12474 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 15:42:37,421 [INFO] Loading UI: http://127.0.0.1:12474/index.html
+2026-11-19 15:42:37,421 [INFO] Launching pywebview window...
+2026-11-19 15:53:50,095 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 15:53:50,096 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 15:53:50,100 [INFO] Database schema applied successfully.
+2026-11-19 15:53:50,120 [INFO] Local UI server: http://127.0.0.1:4641 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 15:53:50,120 [INFO] Loading UI: http://127.0.0.1:4641/index.html
+2026-11-19 15:53:50,120 [INFO] Launching pywebview window...
+2026-11-19 15:58:28,449 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmp0y8pwpzz\\EBWebView\\Default\\shared_proto_db\\metadata\\000003.log'
+2026-11-19 16:05:42,296 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 16:05:42,297 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 16:05:42,303 [INFO] Database schema applied successfully.
+2026-11-19 16:05:42,326 [INFO] Local UI server: http://127.0.0.1:3110 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 16:05:42,326 [INFO] Loading UI: http://127.0.0.1:3110/index.html
+2026-11-19 16:05:42,326 [INFO] Launching pywebview window...
+2026-11-19 17:16:19,354 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 17:16:19,354 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 17:16:19,360 [INFO] Database schema applied successfully.
+2026-11-19 17:16:19,397 [INFO] Local UI server: http://127.0.0.1:3919 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 17:16:19,397 [INFO] Loading UI: http://127.0.0.1:3919/index.html
+2026-11-19 17:16:19,398 [INFO] Launching pywebview window...
+2026-11-19 17:40:43,886 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 17:40:43,886 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 17:40:43,890 [INFO] Database schema applied successfully.
+2026-11-19 17:40:43,932 [INFO] Local UI server: http://127.0.0.1:4220 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 17:40:43,932 [INFO] Loading UI: http://127.0.0.1:4220/index.html
+2026-11-19 17:40:43,932 [INFO] Launching pywebview window...
+2026-11-19 17:43:27,454 [INFO] Automatic online backup is currently disabled.
+2026-11-19 17:46:00,660 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 17:46:00,660 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 17:46:00,664 [INFO] Database schema applied successfully.
+2026-11-19 17:46:00,699 [INFO] Local UI server: http://127.0.0.1:13397 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 17:46:00,699 [INFO] Loading UI: http://127.0.0.1:13397/index.html
+2026-11-19 17:46:00,700 [INFO] Launching pywebview window...
+2026-11-19 18:32:31,832 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 18:32:31,833 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 18:32:31,838 [INFO] Database schema applied successfully.
+2026-11-19 18:32:31,872 [INFO] Local UI server: http://127.0.0.1:13852 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 18:32:31,873 [INFO] Loading UI: http://127.0.0.1:13852/index.html
+2026-11-19 18:32:31,873 [INFO] Launching pywebview window...
+2026-11-19 18:32:35,258 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 18:32:35,258 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 18:32:35,266 [INFO] Database schema applied successfully.
+2026-11-19 18:32:35,336 [INFO] Local UI server: http://127.0.0.1:13853 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 18:32:35,336 [INFO] Loading UI: http://127.0.0.1:13853/index.html
+2026-11-19 18:32:35,337 [INFO] Launching pywebview window...
+2026-11-19 18:33:55,980 [INFO] Automatic online backup is currently disabled.
+2026-11-19 18:39:09,338 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 18:39:09,339 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 18:39:09,344 [INFO] Database schema applied successfully.
+2026-11-19 18:39:09,366 [INFO] Local UI server: http://127.0.0.1:10080 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 18:39:09,366 [INFO] Loading UI: http://127.0.0.1:10080/index.html
+2026-11-19 18:39:09,367 [INFO] Launching pywebview window...
+2026-11-19 18:39:10,990 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 18:39:10,990 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 18:39:10,996 [INFO] Database schema applied successfully.
+2026-11-19 18:39:11,019 [INFO] Local UI server: http://127.0.0.1:10081 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 18:39:11,019 [INFO] Loading UI: http://127.0.0.1:10081/index.html
+2026-11-19 18:39:11,020 [INFO] Launching pywebview window...
+2026-11-19 18:50:16,843 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 18:50:16,844 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 18:50:16,849 [INFO] Database schema applied successfully.
+2026-11-19 18:50:16,864 [INFO] Local UI server: http://127.0.0.1:9275 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 18:50:16,865 [INFO] Loading UI: http://127.0.0.1:9275/index.html
+2026-11-19 18:50:16,865 [INFO] Launching pywebview window...
+2026-11-19 19:01:28,260 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 19:01:28,261 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 19:01:28,266 [INFO] Database schema applied successfully.
+2026-11-19 19:01:28,286 [INFO] Local UI server: http://127.0.0.1:13878 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 19:01:28,287 [INFO] Loading UI: http://127.0.0.1:13878/index.html
+2026-11-19 19:01:28,287 [INFO] Launching pywebview window...
+2026-11-19 19:01:31,070 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-19 19:01:31,071 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-19 19:01:31,077 [INFO] Database schema applied successfully.
+2026-11-19 19:01:31,172 [INFO] Local UI server: http://127.0.0.1:13879 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-19 19:01:31,173 [INFO] Loading UI: http://127.0.0.1:13879/index.html
+2026-11-19 19:01:31,174 [INFO] Launching pywebview window...
+2026-11-19 19:01:40,659 [ERROR] [BROWSER JS ERROR] ERROR: Uncaught ReferenceError: loadCatalog is not defined at http://127.0.0.1:13878/js/components/booking/drop_booking_view.js:185
+STACK: ReferenceError: loadCatalog is not defined
+    at renderDropBookingView (http://127.0.0.1:13878/js/components/booking/drop_booking_view.js:185:3)
+    at renderApp (http://127.0.0.1:13878/js/app.js:138:7)
+    at http://127.0.0.1:13878/js/app.js:181:23
+    at Store.notify (http://127.0.0.1:13878/js/store.js:43:7)
+    at Store.setState (http://127.0.0.1:13878/js/store.js:33:10)
+    at Store.setActiveMenu (http://127.0.0.1:13878/js/store.js:48:10)
+    at HTMLDivElement.<anonymous> (http://127.0.0.1:13878/js/components/layout/sidebar.js:85:15)
+2026-11-19 19:03:59,937 [ERROR] [BROWSER JS ERROR] ERROR: Uncaught ReferenceError: loadCatalog is not defined at http://127.0.0.1:13878/js/components/booking/drop_booking_view.js:185
+STACK: ReferenceError: loadCatalog is not defined
+    at renderDropBookingView (http://127.0.0.1:13878/js/components/booking/drop_booking_view.js:185:3)
+    at renderApp (http://127.0.0.1:13878/js/app.js:138:7)
+    at http://127.0.0.1:13878/js/app.js:181:23
+    at Store.notify (http://127.0.0.1:13878/js/store.js:43:7)
+    at Store.setState (http://127.0.0.1:13878/js/store.js:33:10)
+    at Store.setActiveMenu (http://127.0.0.1:13878/js/store.js:48:10)
+    at HTMLDivElement.<anonymous> (http://127.0.0.1:13878/js/components/layout/sidebar.js:85:15)
+2026-11-19 19:04:02,815 [ERROR] [BROWSER JS ERROR] ERROR: Uncaught ReferenceError: loadCatalog is not defined at http://127.0.0.1:13878/js/components/booking/drop_booking_view.js:185
+STACK: ReferenceError: loadCatalog is not defined
+    at renderDropBookingView (http://127.0.0.1:13878/js/components/booking/drop_booking_view.js:185:3)
+    at renderApp (http://127.0.0.1:13878/js/app.js:138:7)
+    at http://127.0.0.1:13878/js/app.js:181:23
+    at Store.notify (http://127.0.0.1:13878/js/store.js:43:7)
+    at Store.setState (http://127.0.0.1:13878/js/store.js:33:10)
+    at Store.setActiveMenu (http://127.0.0.1:13878/js/store.js:48:10)
+    at HTMLDivElement.<anonymous> (http://127.0.0.1:13878/js/components/layout/sidebar.js:85:15)
+2026-11-20 16:41:01,881 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 16:41:01,882 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 16:41:01,885 [INFO] Database schema applied successfully.
+2026-11-20 16:41:01,920 [INFO] Local UI server: http://127.0.0.1:8346 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 16:41:01,920 [INFO] Loading UI: http://127.0.0.1:8346/index.html
+2026-11-20 16:41:01,920 [INFO] Launching pywebview window...
+2026-11-20 19:18:14,033 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 19:18:14,034 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 19:18:14,040 [INFO] Database schema applied successfully.
+2026-11-20 19:18:14,091 [INFO] Local UI server: http://127.0.0.1:2929 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 19:18:14,092 [INFO] Loading UI: http://127.0.0.1:2929/index.html
+2026-11-20 19:18:14,092 [INFO] Launching pywebview window...
+2026-11-20 19:28:02,161 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 19:28:02,162 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 19:28:02,165 [INFO] Database schema applied successfully.
+2026-11-20 19:28:02,197 [INFO] Local UI server: http://127.0.0.1:1873 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 19:28:02,197 [INFO] Loading UI: http://127.0.0.1:1873/index.html
+2026-11-20 19:28:02,198 [INFO] Launching pywebview window...
+2026-11-20 19:36:57,203 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 19:36:57,203 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 19:36:57,209 [INFO] Database schema applied successfully.
+2026-11-20 19:36:57,251 [INFO] Local UI server: http://127.0.0.1:13726 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 19:36:57,251 [INFO] Loading UI: http://127.0.0.1:13726/index.html
+2026-11-20 19:36:57,252 [INFO] Launching pywebview window...
+2026-11-20 20:06:07,836 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 20:06:07,837 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 20:06:07,842 [INFO] Database schema applied successfully.
+2026-11-20 20:06:07,878 [INFO] Local UI server: http://127.0.0.1:11404 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 20:06:07,878 [INFO] Loading UI: http://127.0.0.1:11404/index.html
+2026-11-20 20:06:07,879 [INFO] Launching pywebview window...
+2026-11-20 20:07:14,417 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 20:07:14,417 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 20:07:14,420 [INFO] Database schema applied successfully.
+2026-11-20 20:07:14,436 [INFO] Local UI server: http://127.0.0.1:9893 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 20:07:14,436 [INFO] Loading UI: http://127.0.0.1:9893/index.html
+2026-11-20 20:07:14,436 [INFO] Launching pywebview window...
+2026-11-20 20:26:40,656 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 20:26:40,656 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 20:26:40,660 [INFO] Database schema applied successfully.
+2026-11-20 20:26:40,698 [INFO] Local UI server: http://127.0.0.1:13305 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 20:26:40,698 [INFO] Loading UI: http://127.0.0.1:13305/index.html
+2026-11-20 20:26:40,698 [INFO] Launching pywebview window...
+2026-11-20 20:28:31,837 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 20:28:31,837 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 20:28:31,843 [INFO] Database schema applied successfully.
+2026-11-20 20:28:31,891 [INFO] Local UI server: http://127.0.0.1:7269 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 20:28:31,891 [INFO] Loading UI: http://127.0.0.1:7269/index.html
+2026-11-20 20:28:31,892 [INFO] Launching pywebview window...
+2026-11-20 20:32:41,905 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 20:32:41,906 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 20:32:41,912 [INFO] Database schema applied successfully.
+2026-11-20 20:32:41,955 [INFO] Local UI server: http://127.0.0.1:10089 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 20:32:41,956 [INFO] Loading UI: http://127.0.0.1:10089/index.html
+2026-11-20 20:32:41,956 [INFO] Launching pywebview window...
+2026-11-20 20:36:16,534 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 20:36:16,535 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 20:36:16,540 [INFO] Database schema applied successfully.
+2026-11-20 20:36:16,592 [INFO] Local UI server: http://127.0.0.1:7585 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 20:36:16,593 [INFO] Loading UI: http://127.0.0.1:7585/index.html
+2026-11-20 20:36:16,594 [INFO] Launching pywebview window...
+2026-11-20 20:37:43,010 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-20 20:37:43,011 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-20 20:37:43,017 [INFO] Database schema applied successfully.
+2026-11-20 20:37:43,059 [INFO] Local UI server: http://127.0.0.1:6831 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-20 20:37:43,059 [INFO] Loading UI: http://127.0.0.1:6831/index.html
+2026-11-20 20:37:43,059 [INFO] Launching pywebview window...
+2026-11-23 16:16:17,279 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-23 16:16:17,280 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-23 16:16:17,288 [INFO] Database schema applied successfully.
+2026-11-23 16:16:17,311 [INFO] Local UI server: http://127.0.0.1:4663 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-23 16:16:17,311 [INFO] Loading UI: http://127.0.0.1:4663/index.html
+2026-11-23 16:16:17,312 [INFO] Launching pywebview window...
+2026-11-23 16:39:56,843 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-23 16:39:56,843 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-23 16:39:56,849 [INFO] Database schema applied successfully.
+2026-11-23 16:39:56,868 [INFO] Local UI server: http://127.0.0.1:5048 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-23 16:39:56,869 [INFO] Loading UI: http://127.0.0.1:5048/index.html
+2026-11-23 16:39:56,870 [INFO] Launching pywebview window...
+2026-11-23 18:12:32,264 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-23 18:12:32,265 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-23 18:12:32,275 [INFO] Database schema applied successfully.
+2026-11-23 18:12:32,300 [INFO] Local UI server: http://127.0.0.1:14125 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-23 18:12:32,301 [INFO] Loading UI: http://127.0.0.1:14125/index.html
+2026-11-23 18:12:32,302 [INFO] Launching pywebview window...
+2026-11-23 18:17:36,141 [INFO] Automatic online backup is currently disabled.
+2026-11-23 19:50:29,341 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-23 19:50:29,341 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-23 19:50:29,346 [INFO] Database schema applied successfully.
+2026-11-23 19:50:29,367 [INFO] Local UI server: http://127.0.0.1:13490 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-23 19:50:29,367 [INFO] Loading UI: http://127.0.0.1:13490/index.html
+2026-11-23 19:50:29,368 [INFO] Launching pywebview window...
+2026-11-23 19:50:58,037 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-23 19:50:58,038 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-23 19:50:58,042 [INFO] Database schema applied successfully.
+2026-11-23 19:50:58,061 [INFO] Local UI server: http://127.0.0.1:11229 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-23 19:50:58,062 [INFO] Loading UI: http://127.0.0.1:11229/index.html
+2026-11-23 19:50:58,062 [INFO] Launching pywebview window...
+2026-11-23 19:51:49,752 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-23 19:51:49,753 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-23 19:51:49,759 [INFO] Database schema applied successfully.
+2026-11-23 19:51:49,775 [INFO] Local UI server: http://127.0.0.1:1874 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-23 19:51:49,775 [INFO] Loading UI: http://127.0.0.1:1874/index.html
+2026-11-23 19:51:49,775 [INFO] Launching pywebview window...
+2026-11-24 15:41:59,299 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-24 15:41:59,299 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-24 15:41:59,313 [INFO] Database schema applied successfully.
+2026-11-24 15:41:59,332 [INFO] Local UI server: http://127.0.0.1:5769 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-24 15:41:59,332 [INFO] Loading UI: http://127.0.0.1:5769/index.html
+2026-11-24 15:41:59,333 [INFO] Launching pywebview window...
+2026-11-24 15:54:26,234 [WARNING] Failed to delete user data folder: [WinError 145] The directory is not empty: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmp1gw2slq8\\EBWebView\\Default\\EdgeSessions'
+2026-11-24 16:34:11,823 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-24 16:34:11,823 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-24 16:34:11,829 [INFO] Database schema applied successfully.
+2026-11-24 16:34:11,848 [INFO] Local UI server: http://127.0.0.1:8027 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-24 16:34:11,848 [INFO] Loading UI: http://127.0.0.1:8027/index.html
+2026-11-24 16:34:11,848 [INFO] Launching pywebview window...
+2026-11-24 16:50:00,700 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-24 16:50:00,700 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-24 16:50:00,704 [INFO] Database schema applied successfully.
+2026-11-24 16:50:00,720 [INFO] Local UI server: http://127.0.0.1:13362 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-24 16:50:00,720 [INFO] Loading UI: http://127.0.0.1:13362/index.html
+2026-11-24 16:50:00,721 [INFO] Launching pywebview window...
+2026-11-24 18:26:31,801 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-24 18:26:31,801 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-24 18:26:31,806 [INFO] Database schema applied successfully.
+2026-11-24 18:26:31,849 [INFO] Local UI server: http://127.0.0.1:13192 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-24 18:26:31,849 [INFO] Loading UI: http://127.0.0.1:13192/index.html
+2026-11-24 18:26:31,850 [INFO] Launching pywebview window...
+2026-11-25 13:43:08,213 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 13:43:08,214 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 13:43:08,221 [INFO] Database schema applied successfully.
+2026-11-25 13:43:08,241 [INFO] Local UI server: http://127.0.0.1:13311 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 13:43:08,241 [INFO] Loading UI: http://127.0.0.1:13311/index.html
+2026-11-25 13:43:08,241 [INFO] Launching pywebview window...
+2026-11-25 13:43:53,498 [INFO] Automatic online backup is currently disabled.
+2026-11-25 13:44:10,577 [ERROR] Backup operation failed: (2003, "Can't connect to MySQL server on 'mysql.testserver.com' (timed out)")
+2026-11-25 13:44:13,805 [ERROR] MySQL connection test failed: (2003, "Can't connect to MySQL server on 'mysql.testserver.com' (timed out)")
+2026-11-25 15:13:51,253 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 15:13:51,254 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 15:13:51,261 [INFO] Database schema applied successfully.
+2026-11-25 15:13:51,284 [INFO] Local UI server: http://127.0.0.1:3718 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 15:13:51,284 [INFO] Loading UI: http://127.0.0.1:3718/index.html
+2026-11-25 15:13:51,285 [INFO] Launching pywebview window...
+2026-11-25 16:59:57,415 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 16:59:57,416 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 16:59:57,420 [INFO] Database schema applied successfully.
+2026-11-25 16:59:57,436 [INFO] Local UI server: http://127.0.0.1:1147 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 16:59:57,437 [INFO] Loading UI: http://127.0.0.1:1147/index.html
+2026-11-25 16:59:57,437 [INFO] Launching pywebview window...
+2026-11-25 19:36:31,306 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 19:36:31,307 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 19:36:31,311 [INFO] Database schema applied successfully.
+2026-11-25 19:36:31,340 [INFO] Local UI server: http://127.0.0.1:2771 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 19:36:31,340 [INFO] Loading UI: http://127.0.0.1:2771/index.html
+2026-11-25 19:36:31,340 [INFO] Launching pywebview window...
+2026-11-25 19:47:52,647 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 19:47:52,648 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 19:47:52,651 [INFO] Database schema applied successfully.
+2026-11-25 19:47:52,682 [INFO] Local UI server: http://127.0.0.1:9630 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 19:47:52,682 [INFO] Loading UI: http://127.0.0.1:9630/index.html
+2026-11-25 19:47:52,683 [INFO] Launching pywebview window...
+2026-11-25 20:00:50,854 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 20:00:50,855 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 20:00:50,858 [INFO] Database schema applied successfully.
+2026-11-25 20:00:50,888 [INFO] Local UI server: http://127.0.0.1:8386 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 20:00:50,888 [INFO] Loading UI: http://127.0.0.1:8386/index.html
+2026-11-25 20:00:50,889 [INFO] Launching pywebview window...
+2026-11-25 20:21:25,189 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 20:21:25,189 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 20:21:25,193 [INFO] Database schema applied successfully.
+2026-11-25 20:21:25,223 [INFO] Local UI server: http://127.0.0.1:8170 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 20:21:25,223 [INFO] Loading UI: http://127.0.0.1:8170/index.html
+2026-11-25 20:21:25,224 [INFO] Launching pywebview window...
+2026-11-25 20:31:04,778 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-25 20:31:04,779 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-25 20:31:04,783 [INFO] Database schema applied successfully.
+2026-11-25 20:31:04,813 [INFO] Local UI server: http://127.0.0.1:2294 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-25 20:31:04,813 [INFO] Loading UI: http://127.0.0.1:2294/index.html
+2026-11-25 20:31:04,814 [INFO] Launching pywebview window...
+2026-11-26 12:52:30,353 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 12:52:30,353 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 12:52:30,359 [INFO] Database schema applied successfully.
+2026-11-26 12:52:30,389 [INFO] Local UI server: http://127.0.0.1:6451 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 12:52:30,390 [INFO] Loading UI: http://127.0.0.1:6451/index.html
+2026-11-26 12:52:30,390 [INFO] Launching pywebview window...
+2026-11-26 12:52:51,731 [ERROR] Playwright not installed: No module named 'playwright'
+2026-11-26 13:11:35,629 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 13:11:35,630 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 13:11:35,636 [INFO] Database schema applied successfully.
+2026-11-26 13:11:35,679 [INFO] Local UI server: http://127.0.0.1:3631 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 13:11:35,679 [INFO] Loading UI: http://127.0.0.1:3631/index.html
+2026-11-26 13:11:35,680 [INFO] Launching pywebview window...
+2026-11-26 13:25:14,824 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 13:25:14,824 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 13:25:14,828 [INFO] Database schema applied successfully.
+2026-11-26 13:25:14,859 [INFO] Local UI server: http://127.0.0.1:4343 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 13:25:14,859 [INFO] Loading UI: http://127.0.0.1:4343/index.html
+2026-11-26 13:25:14,860 [INFO] Launching pywebview window...
+2026-11-26 13:31:11,018 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 13:31:11,018 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 13:31:11,022 [INFO] Database schema applied successfully.
+2026-11-26 13:31:11,037 [INFO] Local UI server: http://127.0.0.1:6182 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 13:31:11,037 [INFO] Loading UI: http://127.0.0.1:6182/index.html
+2026-11-26 13:31:11,038 [INFO] Launching pywebview window...
+2026-11-26 18:04:50,914 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 18:04:50,915 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 18:04:50,918 [INFO] Database schema applied successfully.
+2026-11-26 18:04:50,934 [INFO] Local UI server: http://127.0.0.1:13815 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 18:04:50,934 [INFO] Loading UI: http://127.0.0.1:13815/index.html
+2026-11-26 18:04:50,935 [INFO] Launching pywebview window...
+2026-11-26 18:13:00,865 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 18:13:00,865 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 18:13:00,869 [INFO] Database schema applied successfully.
+2026-11-26 18:13:00,911 [INFO] Local UI server: http://127.0.0.1:7566 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 18:13:00,912 [INFO] Loading UI: http://127.0.0.1:7566/index.html
+2026-11-26 18:13:00,912 [INFO] Launching pywebview window...
+2026-11-26 18:23:08,909 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 18:23:08,910 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 18:23:08,916 [INFO] Database schema applied successfully.
+2026-11-26 18:23:08,935 [INFO] Local UI server: http://127.0.0.1:7015 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 18:23:08,935 [INFO] Loading UI: http://127.0.0.1:7015/index.html
+2026-11-26 18:23:08,935 [INFO] Launching pywebview window...
+2026-11-26 18:49:02,880 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 18:49:02,880 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 18:49:02,886 [INFO] Database schema applied successfully.
+2026-11-26 18:49:02,909 [INFO] Local UI server: http://127.0.0.1:10876 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 18:49:02,909 [INFO] Loading UI: http://127.0.0.1:10876/index.html
+2026-11-26 18:49:02,910 [INFO] Launching pywebview window...
+2026-11-26 19:08:34,140 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 19:08:34,140 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 19:08:34,144 [INFO] Database schema applied successfully.
+2026-11-26 19:08:34,161 [INFO] Local UI server: http://127.0.0.1:5036 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 19:08:34,161 [INFO] Loading UI: http://127.0.0.1:5036/index.html
+2026-11-26 19:08:34,162 [INFO] Launching pywebview window...
+2026-11-26 19:13:03,214 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 19:13:03,214 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 19:13:03,217 [INFO] Database schema applied successfully.
+2026-11-26 19:13:03,233 [INFO] Local UI server: http://127.0.0.1:3657 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 19:13:03,233 [INFO] Loading UI: http://127.0.0.1:3657/index.html
+2026-11-26 19:13:03,234 [INFO] Launching pywebview window...
+2026-11-26 19:31:37,314 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 19:31:37,315 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 19:31:37,322 [INFO] Database schema applied successfully.
+2026-11-26 19:31:37,345 [INFO] Local UI server: http://127.0.0.1:3629 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 19:31:37,345 [INFO] Loading UI: http://127.0.0.1:3629/index.html
+2026-11-26 19:31:37,346 [INFO] Launching pywebview window...
+2026-11-26 19:43:28,868 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-26 19:43:28,868 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-26 19:43:28,872 [INFO] Database schema applied successfully.
+2026-11-26 19:43:28,889 [INFO] Local UI server: http://127.0.0.1:8343 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-26 19:43:28,890 [INFO] Loading UI: http://127.0.0.1:8343/index.html
+2026-11-26 19:43:28,890 [INFO] Launching pywebview window...
+2026-11-27 15:40:49,715 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 15:40:49,716 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 15:40:49,719 [INFO] Database schema applied successfully.
+2026-11-27 15:40:49,752 [INFO] Local UI server: http://127.0.0.1:2415 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 15:40:49,752 [INFO] Loading UI: http://127.0.0.1:2415/index.html
+2026-11-27 15:40:49,753 [INFO] Launching pywebview window...
+2026-11-27 15:46:45,468 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 15:46:45,468 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 15:46:45,472 [INFO] Database schema applied successfully.
+2026-11-27 15:46:45,502 [INFO] Local UI server: http://127.0.0.1:7350 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 15:46:45,503 [INFO] Loading UI: http://127.0.0.1:7350/index.html
+2026-11-27 15:46:45,503 [INFO] Launching pywebview window...
+2026-11-27 15:47:59,250 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 15:47:59,250 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 15:47:59,253 [INFO] Database schema applied successfully.
+2026-11-27 15:47:59,284 [INFO] Local UI server: http://127.0.0.1:3262 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 15:47:59,284 [INFO] Loading UI: http://127.0.0.1:3262/index.html
+2026-11-27 15:47:59,284 [INFO] Launching pywebview window...
+2026-11-27 15:57:01,309 [WARNING] Failed to delete user data folder: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\sb850\\AppData\\Local\\Temp\\tmpsswdvlu6\\EBWebView\\Default\\shared_proto_db\\metadata\\000003.log'
+2026-11-27 15:59:18,045 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 15:59:18,046 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 15:59:18,050 [INFO] Database schema applied successfully.
+2026-11-27 15:59:18,083 [INFO] Local UI server: http://127.0.0.1:1489 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 15:59:18,083 [INFO] Loading UI: http://127.0.0.1:1489/index.html
+2026-11-27 15:59:18,084 [INFO] Launching pywebview window...
+2026-11-27 17:24:52,461 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 17:24:52,462 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 17:24:52,466 [INFO] Database schema applied successfully.
+2026-11-27 17:24:52,482 [INFO] Local UI server: http://127.0.0.1:2062 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 17:24:52,483 [INFO] Loading UI: http://127.0.0.1:2062/index.html
+2026-11-27 17:24:52,483 [INFO] Launching pywebview window...
+2026-11-27 17:30:25,721 [INFO] Automatic online backup is currently disabled.
+2026-11-27 17:31:49,834 [ERROR] MySQL connection test failed: (2013, 'Lost connection to MySQL server during query')
+2026-11-27 17:59:17,960 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 17:59:17,961 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 17:59:17,965 [INFO] Database schema applied successfully.
+2026-11-27 17:59:17,981 [INFO] Local UI server: http://127.0.0.1:3545 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 17:59:17,982 [INFO] Loading UI: http://127.0.0.1:3545/index.html
+2026-11-27 17:59:17,982 [INFO] Launching pywebview window...
+2026-11-27 17:59:21,140 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 17:59:21,140 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 17:59:21,147 [INFO] Database schema applied successfully.
+2026-11-27 17:59:21,177 [INFO] Local UI server: http://127.0.0.1:10854 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 17:59:21,177 [INFO] Loading UI: http://127.0.0.1:10854/index.html
+2026-11-27 17:59:21,178 [INFO] Launching pywebview window...
+2026-11-27 18:00:29,315 [INFO] Saved 18 receipt setting(s).
+2026-11-27 18:08:27,877 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 18:08:27,877 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 18:08:27,881 [INFO] Database schema applied successfully.
+2026-11-27 18:08:27,899 [INFO] Local UI server: http://127.0.0.1:8520 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 18:08:27,900 [INFO] Loading UI: http://127.0.0.1:8520/index.html
+2026-11-27 18:08:27,900 [INFO] Launching pywebview window...
+2026-11-27 18:13:08,873 [INFO] Saved 18 receipt setting(s).
+2026-11-27 18:15:33,973 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 18:15:33,974 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 18:15:33,978 [INFO] Database schema applied successfully.
+2026-11-27 18:15:33,996 [INFO] Local UI server: http://127.0.0.1:3746 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 18:15:33,996 [INFO] Loading UI: http://127.0.0.1:3746/index.html
+2026-11-27 18:15:33,996 [INFO] Launching pywebview window...
+2026-11-27 18:28:15,092 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 18:28:15,092 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 18:28:15,096 [INFO] Database schema applied successfully.
+2026-11-27 18:28:15,114 [INFO] Local UI server: http://127.0.0.1:3437 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 18:28:15,114 [INFO] Loading UI: http://127.0.0.1:3437/index.html
+2026-11-27 18:28:15,115 [INFO] Launching pywebview window...
+2026-11-27 19:06:34,016 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 19:06:34,016 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 19:06:34,021 [INFO] Database schema applied successfully.
+2026-11-27 19:06:34,038 [INFO] Local UI server: http://127.0.0.1:4674 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 19:06:34,039 [INFO] Loading UI: http://127.0.0.1:4674/index.html
+2026-11-27 19:06:34,039 [INFO] Launching pywebview window...
+2026-11-27 19:07:22,830 [INFO] Automatic online backup is currently disabled.
+2026-11-27 19:11:20,309 [INFO] Saved 14 new order setting(s).
+2026-11-27 19:16:30,580 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 19:16:30,581 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 19:16:30,588 [INFO] Database schema applied successfully.
+2026-11-27 19:16:30,636 [INFO] Local UI server: http://127.0.0.1:7458 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 19:16:30,637 [INFO] Loading UI: http://127.0.0.1:7458/index.html
+2026-11-27 19:16:30,637 [INFO] Launching pywebview window...
+2026-11-27 19:17:13,725 [INFO] Saved 22 new order setting(s).
+2026-11-27 19:57:56,105 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-27 19:57:56,106 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-27 19:57:56,110 [INFO] Database schema applied successfully.
+2026-11-27 19:57:56,127 [INFO] Local UI server: http://127.0.0.1:14438 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-27 19:57:56,127 [INFO] Loading UI: http://127.0.0.1:14438/index.html
+2026-11-27 19:57:56,128 [INFO] Launching pywebview window...
+2026-11-28 18:05:25,777 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-28 18:05:25,778 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-28 18:05:25,782 [INFO] Database schema applied successfully.
+2026-11-28 18:05:25,800 [INFO] Local UI server: http://127.0.0.1:4760 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-28 18:05:25,800 [INFO] Loading UI: http://127.0.0.1:4760/index.html
+2026-11-28 18:05:25,801 [INFO] Launching pywebview window...
+2026-11-28 18:06:31,960 [INFO] Thermal receipt spooled for Order #QDC1047
+2026-11-28 18:06:32,188 [INFO] Thermal receipt spooled for Order #QDC1047
+2026-11-28 18:06:32,334 [INFO] Receipt spooled successfully to Microsoft Print to PDF
+2026-11-28 18:06:32,336 [INFO] Receipt spooled successfully to Microsoft Print to PDF
+2026-11-28 18:09:48,141 [INFO] Automatic online backup is currently disabled.
+2026-11-29 17:17:29,975 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-29 17:17:29,976 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-29 17:17:29,981 [INFO] Database schema applied successfully.
+2026-11-29 17:17:30,015 [INFO] Local UI server: http://127.0.0.1:7681 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-29 17:17:30,015 [INFO] Loading UI: http://127.0.0.1:7681/index.html
+2026-11-29 17:17:30,016 [INFO] Launching pywebview window...
+2026-11-29 17:19:49,587 [INFO] Saved 22 new order setting(s).
+2026-11-29 17:33:43,784 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-29 17:33:43,784 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-29 17:33:43,788 [INFO] Database schema applied successfully.
+2026-11-29 17:33:43,822 [INFO] Local UI server: http://127.0.0.1:7462 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-29 17:33:43,823 [INFO] Loading UI: http://127.0.0.1:7462/index.html
+2026-11-29 17:33:43,823 [INFO] Launching pywebview window...
+2026-11-29 17:35:06,562 [INFO] Saved 22 new order setting(s).
+2026-11-30 17:29:57,450 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-30 17:29:57,451 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-30 17:29:57,456 [INFO] Database schema applied successfully.
+2026-11-30 17:29:57,476 [INFO] Local UI server: http://127.0.0.1:11520 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-30 17:29:57,476 [INFO] Loading UI: http://127.0.0.1:11520/index.html
+2026-11-30 17:29:57,477 [INFO] Launching pywebview window...
+2026-11-30 19:07:41,556 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-30 19:07:41,557 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-30 19:07:41,563 [INFO] Database schema applied successfully.
+2026-11-30 19:07:41,610 [INFO] Local UI server: http://127.0.0.1:11088 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-30 19:07:41,611 [INFO] Loading UI: http://127.0.0.1:11088/index.html
+2026-11-30 19:07:41,611 [INFO] Launching pywebview window...
+2026-11-30 19:08:34,788 [INFO] Saved 6 store info setting(s).
+2026-11-30 19:22:44,172 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-11-30 19:22:44,173 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-11-30 19:22:44,177 [INFO] Database schema applied successfully.
+2026-11-30 19:22:44,207 [INFO] Local UI server: http://127.0.0.1:3915 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-11-30 19:22:44,207 [INFO] Loading UI: http://127.0.0.1:3915/index.html
+2026-11-30 19:22:44,207 [INFO] Launching pywebview window...
+2026-12-01 13:38:27,174 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-12-01 13:38:27,176 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-12-01 13:38:27,180 [INFO] Database schema applied successfully.
+2026-12-01 13:38:27,198 [INFO] Local UI server: http://127.0.0.1:3179 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-12-01 13:38:27,198 [INFO] Loading UI: http://127.0.0.1:3179/index.html
+2026-12-01 13:38:27,199 [INFO] Launching pywebview window...
+2026-12-01 15:30:16,708 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-12-01 15:30:16,709 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-12-01 15:30:16,714 [INFO] Database schema applied successfully.
+2026-12-01 15:30:16,746 [INFO] Local UI server: http://127.0.0.1:10606 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-12-01 15:30:16,746 [INFO] Loading UI: http://127.0.0.1:10606/index.html
+2026-12-01 15:30:16,746 [INFO] Launching pywebview window...
+2026-12-02 13:58:22,220 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-12-02 13:58:22,221 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-12-02 13:58:22,228 [INFO] Database schema applied successfully.
+2026-12-02 13:58:22,279 [INFO] Local UI server: http://127.0.0.1:10549 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-12-02 13:58:22,280 [INFO] Loading UI: http://127.0.0.1:10549/index.html
+2026-12-02 13:58:22,280 [INFO] Launching pywebview window...
+2026-12-02 14:18:06,254 [INFO] Starting QDC Store Terminal (pywebview / Edge WebView2)...
+2026-12-02 14:18:06,254 [INFO] Database: C:\Users\sb850\OneDrive\Desktop\QDC 1\data\qdc_store.db
+2026-12-02 14:18:06,258 [INFO] Database schema applied successfully.
+2026-12-02 14:18:06,274 [INFO] Local UI server: http://127.0.0.1:2008 -> C:\Users\sb850\OneDrive\Desktop\QDC 1\ui
+2026-12-02 14:18:06,275 [INFO] Loading UI: http://127.0.0.1:2008/index.html
+2026-12-02 14:18:06,275 [INFO] Launching pywebview window...

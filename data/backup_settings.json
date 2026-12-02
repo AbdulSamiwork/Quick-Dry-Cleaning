@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "host": "mysql.testserver.com",
+  "port": 3306,
+  "user": "admin",
+  "password": "",
+  "database": "qdc_cloud_backup",
+  "interval_hours": 6,
+  "last_backup_time": "2026-11-25 01:44:10 PM",
+  "last_backup_status": "error",
+  "last_backup_message": "Backup failed: (2003, \"Can't connect to MySQL server on 'mysql.testserver.com' (timed out)\")",
+  "auto_create_tables": true
+}

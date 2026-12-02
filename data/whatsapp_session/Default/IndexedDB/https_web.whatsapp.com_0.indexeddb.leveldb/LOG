@@ -1,0 +1,39 @@
+2026/11/27-15:59:55.814 38a4 Reusing MANIFEST C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/27-15:59:55.815 38a4 Recovering log #4
+2026/11/27-15:59:55.868 38a4 Reusing old log C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000004.log 
+2026/11/27-15:59:57.220 1a18 Level-0 table #8: started
+2026/11/27-15:59:57.232 1a18 Level-0 table #8: 114533 bytes OK
+2026/11/27-15:59:57.237 1a18 Delete type=0 #4
+2026/11/27-15:59:57.238 1a18 Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/27-15:59:57.245 1a18 Level-0 table #10: started
+2026/11/27-15:59:57.248 1a18 Level-0 table #10: 1819 bytes OK
+2026/11/27-15:59:57.252 1a18 Delete type=0 #7
+2026/11/27-15:59:57.253 1a18 Manual compaction at level-0 from '\x00\x09\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0e\x00\x00\x05' @ 10139 : 1
+2026/11/27-15:59:57.253 1a18 Compacting 1@0 + 1@1 files
+2026/11/27-15:59:57.273 1a18 Generated table #11@0: 2998 keys, 37156 bytes
+2026/11/27-15:59:57.273 1a18 Compacted 1@0 + 1@1 files => 37156 bytes
+2026/11/27-15:59:57.278 1a18 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/27-15:59:57.279 1a18 Delete type=2 #10
+2026/11/27-15:59:57.280 1a18 Manual compaction at level-0 from '\x00\x0e\x00\x00\x05' @ 10139 : 1 .. '\x00\x0a\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/27-15:59:57.283 1a18 Level-0 table #13: started
+2026/11/27-15:59:57.286 1a18 Level-0 table #13: 5030 bytes OK
+2026/11/27-15:59:57.290 1a18 Delete type=2 #8
+2026/11/27-15:59:57.291 1a18 Delete type=0 #9
+2026/11/27-15:59:57.293 1a18 Manual compaction at level-0 from '\x00\x0c\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x0d\x00\x00\x00' @ 0 : 0; will stop at '\x00\x11\x00\x00\x05' @ 10579 : 1
+2026/11/27-15:59:57.293 1a18 Compacting 1@0 + 1@1 files
+2026/11/27-15:59:57.304 1a18 Generated table #14@0: 3269 keys, 38919 bytes
+2026/11/27-15:59:57.304 1a18 Compacted 1@0 + 1@1 files => 38919 bytes
+2026/11/27-15:59:57.307 1a18 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/27-15:59:57.308 1a18 Delete type=2 #13
+2026/11/27-15:59:57.310 2e04 Manual compaction at level-0 from '\x00\x11\x00\x00\x05' @ 10579 : 1 .. '\x00\x0d\x00\x00\x00' @ 0 : 0; will stop at (end)
+2026/11/27-15:59:57.315 2e04 Level-0 table #16: started
+2026/11/27-15:59:57.318 2e04 Level-0 table #16: 6306 bytes OK
+2026/11/27-15:59:57.324 2e04 Delete type=2 #11
+2026/11/27-15:59:57.324 2e04 Delete type=0 #12
+2026/11/27-15:59:57.328 2e04 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at '\x00\x02\x06 \x03\x00\x00\x00\x00\x00\x80V@\x00\x01\x0b\x00I\x00d\x00T\x00t\x00l\x009\x000\x00D\x00a\x00y\x00s' @ 11003 : 0
+2026/11/27-15:59:57.328 2e04 Compacting 1@0 + 1@1 files
+2026/11/27-15:59:57.339 2e04 Generated table #17@0: 2893 keys, 25774 bytes
+2026/11/27-15:59:57.339 2e04 Compacted 1@0 + 1@1 files => 25774 bytes
+2026/11/27-15:59:57.342 2e04 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/11/27-15:59:57.344 2e04 Delete type=2 #16
+2026/11/27-15:59:57.344 2e04 Manual compaction at level-0 from '\x00\x02\x06 \x03\x00\x00\x00\x00\x00\x80V@\x00\x01\x0b\x00I\x00d\x00T\x00t\x00l\x009\x000\x00D\x00a\x00y\x00s' @ 11003 : 0 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)

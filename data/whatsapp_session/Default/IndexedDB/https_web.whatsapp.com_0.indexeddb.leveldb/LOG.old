@@ -1,0 +1,7 @@
+2026/11/27-15:59:43.184 f08 Reusing MANIFEST C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/11/27-15:59:43.185 f08 Recovering log #3
+2026/11/27-15:59:43.188 f08 Reusing old log C:\Users\sb850\OneDrive\Desktop\QDC 1\data\whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000003.log 
+2026/11/27-15:59:49.793 8bc Level-0 table #5: started
+2026/11/27-15:59:49.798 8bc Level-0 table #5: 9846 bytes OK
+2026/11/27-15:59:49.802 8bc Delete type=0 #3
+2026/11/27-15:59:49.802 8bc Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
