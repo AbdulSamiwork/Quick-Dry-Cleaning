@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Dry Cleaning Software - Terminal</title>
+  
+  <!-- Global Error Logger -->
+  <script>
+    function reportError(msg) {
+      try {
+        fetch('/log', { method: 'POST', body: msg });
+      } catch (err) {}
+    }
+    window.addEventListener('error', function(e) {
+      const info = 'ERROR: ' + e.message + ' at ' + e.filename + ':' + e.lineno + (e.error ? ('\nSTACK: ' + e.error.stack) : '');
+      reportError(info);
+      console.error(info);
+    });
+    window.addEventListener('unhandledrejection', function(e) {
+      const info = 'PROMISE REJECTION: ' + (e.reason ? (e.reason.stack || e.reason) : 'Unknown');
+      reportError(info);
+      console.error(info);
+    });
+  </script>
+
+  <!-- Core Theme & Print Styles -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/print.css">
+
+  <!-- pywebview bridge is injected automatically by the runtime -->
+</head>
+<body>
+  <div id="app-shell">
+    <!-- Top Header Navigation Slot -->
+    <div id="top-header-slot"></div>
+
+    <!-- Main Content Area: Sidebar + Active View Slot -->
+    <div id="main-content-area">
+      <aside id="sidebar-slot"></aside>
+      <main id="view-container"></main>
+    </div>
+  </div>
+
+  <!-- Thermal Slip Print Mount -->
+  <div id="thermal-receipt" style="display: none;"></div>
+
+  <!-- Main JavaScript App Entry -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
